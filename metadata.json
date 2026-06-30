@@ -1,0 +1,6 @@
+{
+  "name": "Vehicle Routing Optimizer",
+  "description": "An interactive academic dashboard for demonstrating Vehicle Routing Problem (VRP) optimization models, cost calculations, capacity constraints, and route visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
